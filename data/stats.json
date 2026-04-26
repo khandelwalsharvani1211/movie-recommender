@@ -1,0 +1,8 @@
+{
+  "movieStats": {
+    "totalMovies": 45430,
+    "averageRating": 6.2,
+    "byIndustry": { "Hollywood": 44922, "Bollywood": 508 },
+    "byMood": { "Action": 2227, "Happy": 854, "Thriller": 2140, "Romantic": 1756 }
+  }
+}

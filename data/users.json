@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Admin User",
+      "email": "admin@movie.local",
+      "passwordHash": "$2b$10$ON1QQc0WsArbK.AkPBzBgupJ26LJWEJqMjOblXWiUklTVDSNCnpcW",
+      "role": "admin",
+      "createdAt": "2026-04-25T00:00:00.000Z",
+      "lastLoginAt": "2026-04-24T21:54:08.210Z"
+    },
+    {
+      "id": "user-standard",
+      "name": "Demo User",
+      "email": "user@movie.local",
+      "passwordHash": "$2b$10$5NNhOij7sa5DRgLn8FrGveWppF5IqoKACuAmX0qmcfM3d9bDp7yZe",
+      "role": "user",
+      "createdAt": "2026-04-25T00:00:00.000Z",
+      "lastLoginAt": "2026-04-24T22:03:44.010Z",
+      "favorites": [
+        155
+      ],
+      "watchLater": []
+    },
+    {
+      "id": "74acf078-7d19-42a1-b1ac-f4f3a8399bf2",
+      "name": "Ishran",
+      "email": "ishran.sohail@gmail.com",
+      "passwordHash": "$2b$10$NO2EsN9ZzTgPlheCtV.rB.qkSybu0.lbqeN6pI1yXNOWcyR2T4EgG",
+      "role": "user",
+      "favorites": [],
+      "watchLater": [],
+      "createdAt": "2026-04-26T20:37:27.339Z"
+    }
+  ]
+}
