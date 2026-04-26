@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 
+const API_BASE_URL = "https://movie-recommender-5xts.onrender.com";
 const TOKEN_KEY = "movie-recommender-token";
 const MOODS = ["", "Romantic", "Thriller", "Happy", "Action", "General"];
 const INDUSTRIES = ["", "Hollywood", "Bollywood"];
@@ -164,7 +165,7 @@ function toQueryString(filters) {
 }
 
 async function apiRequest(path, { method = "GET", token = "", body } = {}) {
-  const response = await fetch(path, {
+  const response = await fetch(API_BASE_URL + path, {
     method,
     headers: {
       ...(body ? { "Content-Type": "application/json" } : {}),
